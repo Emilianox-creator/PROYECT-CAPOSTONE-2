@@ -1,0 +1,57 @@
+#psrt{
+    background-color: #EAEFEF;
+}
+
+#Tony{
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+}
+
+.uaa{
+   text-decoration: none; 
+   color:black
+}
+
+
+.pryct > li{
+    font-size: 20px;
+}
+
+.pryct > li > h2{
+    font-size: 25px;
+}
+.pry{
+    list-style-type:none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.git{
+    font-style: italic;
+    color:black;
+    text-decoration: none;
+}
+
+#we{
+    background-color: #BFC9D1;
+}
+
+.elf{
+    display:flex;
+    align-content: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 15px;
+}
+.elf > a{
+    cursor: pointer;
+    text-decoration-line: none; 
+    text-decoration-style: solid;
+    text-decoration-color: black;
+    text-decoration-thickness: auto;
+}
+
+.footera{
+    text-align: center;
+}
